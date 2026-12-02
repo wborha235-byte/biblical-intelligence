@@ -1,0 +1,18 @@
+{
+  "name": "Biblical Intelligence",
+  "short_name": "Bible AI",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10130f",
+  "theme_color": "#11140f",
+  "description": "iPhone-first Biblical reading and research workspace",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
